@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Receipt Tracking App",
+    "slug": "receipt-tracking-app",
+    "version": "1.0.0",
+    "scheme": "receipt-tracking-app",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "description": "A mobile application for tracking receipts and categorizing expenses with OCR capabilities",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.receipttracking.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs access to camera to take photos of receipts",
+        "NSPhotoLibraryUsageDescription": "This app needs access to photo library to select receipt images"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.receipttracking.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ],
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to select receipt images."
+        }
+      ]
+    ]
+  }
+}
